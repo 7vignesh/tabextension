@@ -1,0 +1,30 @@
+# API Keys - DO NOT COMMIT
+config.js
+
+# Optional: Ignore if you have a real API key
+# Uncomment the line below to track config.js template
+# !config.example.js
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Extension files
+*.crx
+*.pem
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
